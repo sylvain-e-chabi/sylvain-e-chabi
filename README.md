@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hey, I'm Sylvain 👋
 
-<!--
-**sylvain-e-chabi/sylvain-e-chabi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> ☁️ Multi-cloud architect | FinOps³ certified | 10 years AWS Authorized Instructor  
+> **I don't just build cloud — I teach organizations how to think in it.**
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧭 What I do
+
+- **Cloud Architecture** — Multi-cloud standards & governance at scale (AWS · GCP · Azure · Scaleway)
+- **FinOps** — Triple certified: Practitioner · Engineer · FOCUS Analyst
+- **GenAI & Data** — RAG pipelines, Bedrock, SageMaker, vector DBs, LLM integrations
+- **Training & L&D** — delivering AWS technical programs across France, Switzerland & Africa
+
+---
+
+## 🏅 Certifications
+
+| Cloud | FinOps | AI / Other |
+|-------|--------|------------|
+| AWS Professional Solutions Architect | FinOps Certified Engineer | NVIDIA AI Infrastructure & Operations |
+| AWS Professional DevOps | FinOps Certified FOCUS Analyst | Google Cloud Digital Leader |
+| AWS Specialty Security | FinOps Certified Practitioner | Google Cloud Data Practitioner |
+| AWS AI Practitioner | | Scaleway Foundation · Network · Security |
+
+---
+
+## 🤝 Let's connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-sylvain--e--chabi-0077B5?style=flat&logo=linkedin)](https://www.linkedin.com/in/sylvain-e-chabi)
+[![Email](https://img.shields.io/badge/Email-sylvain.chabi%40gmail.com-D14836?style=flat&logo=gmail)](mailto:sylvain.chabi@gmail.com)
+
+---
