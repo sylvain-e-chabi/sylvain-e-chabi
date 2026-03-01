@@ -28,6 +28,6 @@
 ## 🤝 Let's connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-sylvain--e--chabi-0077B5?style=flat&logo=linkedin)](https://www.linkedin.com/in/sylvain-e-chabi)
-[![Email](https://img.shields.io/badge/Email-sylvain.chabi%40gmail.com-D14836?style=flat&logo=gmail)](mailto:sylvain.chabi@gmail.com)
+[![Email](https://img.shields.io/badge/Email-sylvain@squadmasters.club-D14836?style=flat&logo=gmail)](mailto:sylvain@squadmasters.club)
 
 ---
